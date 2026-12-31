@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maths Chapitre 3 : Suites numériques (fiche + quiz) | QI+1</title>
+<meta name="description" content="Fiche de révision maths (spécialité, terminale), chapitre 3 : Suites numériques. 19 questions-réponses et quiz interactif gratuit pour le Bac.">
+<link rel="canonical" href="https://qiplus1.github.io/QIplus1/maths-chapitre-3.html">
+<meta property="og:url" content="https://qiplus1.github.io/QIplus1/maths-chapitre-3.html">
+<meta name="theme-color" content="#060b1f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="QI+1">
+<meta property="og:title" content="Maths Chapitre 3 : Suites numériques (fiche + quiz) | QI+1">
+<meta property="og:description" content="Fiche de révision maths (spécialité, terminale), chapitre 3 : Suites numériques. 19 questions-réponses et quiz interactif gratuit pour le Bac.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://qiplus1.github.io/QIplus1/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg-deep:#060b1f; --bg-mid:#0e1a44; --card-bg:#0b1638; --card-border:rgba(159,216,255,0.14);
+         --star-light:#9fd8ff; --white:#f5f8ff; --muted:#7c8db5; --gold:#f2c572; }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; }
+  body{ font-family:'Inter', system-ui, sans-serif;
+    background: radial-gradient(ellipse at 20% -10%, rgba(159,216,255,0.08), transparent 55%),
+                radial-gradient(ellipse at 100% 110%, rgba(242,197,114,0.05), transparent 45%),
+                linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 100%);
+    background-attachment: fixed;
+    color:var(--white); min-height:100vh; display:flex; justify-content:center; padding:40px 18px; }
+  .wrap{ width:100%; max-width:760px; }
+  .brand{ text-align:center; margin-bottom:24px; font-family:'Fraunces', Georgia, serif; font-size:15px; letter-spacing:0.08em; color:var(--gold); }
+  .brand a{ color:var(--gold); text-decoration:none; }
+  .card{ background:var(--card-bg); border:1px solid var(--card-border); border-radius:18px; padding:36px 34px; box-shadow:0 30px 80px rgba(0,0,0,0.45); }
+  .crumbs{ font-size:13px; color:var(--muted); margin:0 0 16px 0; }
+  .crumbs a{ color:var(--muted); text-decoration:none; } .crumbs a:hover{ color:var(--star-light); }
+  h1{ font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(22px,4vw,28px); line-height:1.3; margin:0 0 18px 0; }
+  h2{ font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:19px; color:var(--star-light); margin:34px 0 6px 0; padding-top:6px; border-top:1px solid var(--card-border); }
+  h3{ font-size:15.5px; font-weight:600; color:var(--white); margin:20px 0 6px 0; line-height:1.45; }
+  p{ font-size:15px; line-height:1.7; margin:0 0 12px 0; }
+  .muted{ color:var(--muted); font-size:13.5px; }
+  .answer{ color:#dfe8fb; border-left:3px solid rgba(242,197,114,0.5); padding-left:14px; margin-left:2px; }
+  .cta{ display:inline-block; background:var(--gold); color:var(--bg-deep); font-weight:600; font-size:15px; padding:12px 22px; border-radius:10px; text-decoration:none; margin:6px 0 4px 0; }
+  .cta:hover{ filter:brightness(1.08); }
+  .cta-row{ margin:18px 0 6px 0; }
+  a{ color:var(--star-light); }
+  ul.list{ list-style:none; padding:0; margin:0 0 8px 0; }
+  ul.list li{ margin:0 0 8px 0; }
+  ul.list a{ text-decoration:none; display:block; padding:12px 14px; background:rgba(159,216,255,0.05); border:1px solid rgba(159,216,255,0.14); border-radius:10px; font-size:14.5px; line-height:1.45; color:var(--white); }
+  ul.list a:hover{ border-color:var(--star-light); background:rgba(159,216,255,0.1); }
+  ul.list small{ display:block; color:var(--gold); font-size:11.5px; letter-spacing:0.04em; margin-bottom:2px; }
+  .pn{ display:flex; justify-content:space-between; gap:12px; margin-top:30px; flex-wrap:wrap; }
+  .pn a{ font-size:13.5px; text-decoration:none; color:var(--muted); max-width:48%; } .pn a:hover{ color:var(--star-light); }
+  .nav-links{ display:flex; gap:16px; justify-content:center; margin-top:26px; flex-wrap:wrap; }
+  .nav-links a{ font-size:13px; color:var(--muted); text-decoration:none; } .nav-links a:hover{ color:var(--star-light); }
+  @media (max-width:520px){ .card{ padding:26px 20px; } .pn a{ max-width:100%; } }
+  pre.code{ background:rgba(159,216,255,0.06); border:1px solid rgba(159,216,255,0.16); border-left:3px solid rgba(242,197,114,0.5); border-radius:8px; padding:12px 14px; margin:0 0 12px 2px; font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace; font-size:13px; line-height:1.55; color:#dfe8fb; overflow-x:auto; white-space:pre; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><a href="index.html">QI+1</a></div>
+  <main class="card">
+    <p class="crumbs"><a href="index.html">QI+1</a> &rsaquo; <a href="revision-bac.html">Fiches Bac</a> &rsaquo; Maths</p>
+    <h1>Maths – Chapitre 3 : Suites numériques</h1>
+    <p>Cette fiche de révision rassemble les <strong>19 questions-réponses</strong> du chapitre 3 de spécialité mathématiques (terminale). Relis les réponses, puis teste-toi avec le quiz interactif : en cas d'erreur, la question revient en fin de série jusqu'à ce que tu la maîtrises.</p>
+    <div class="cta-row"><a class="cta" href="index.html#maths-m3">Lancer le quiz de ce chapitre &rarr;</a></div>
+    <h2>Questions et réponses du chapitre</h2>
+    <h3>Qu&#x27;est-ce qu&#x27;une suite numérique ?</h3>
+    <p class="answer">Une fonction définie sur les entiers naturels (ou à partir d&#x27;un certain rang), à valeurs réelles.</p>
+    <h3>Quelle différence entre définition explicite et par récurrence ?</h3>
+    <p class="answer">La définition explicite donne directement uₙ. La récurrence donne un terme à partir des précédents.</p>
+    <h3>Comment rédiger un raisonnement par récurrence ?</h3>
+    <p class="answer">Initialisation : la propriété est vraie au premier rang. Hérédité : on suppose P(n) vraie pour un n fixé et on démontre P(n+1). Conclusion : P(n) est vraie pour tout n à partir du premier rang.</p>
+    <h3>Comment montrer qu&#x27;une suite est croissante ou décroissante ?</h3>
+    <p class="answer">On étudie le signe de uₙ₊₁ − uₙ (positif : croissante ; négatif : décroissante). On peut aussi raisonner par récurrence.</p>
+    <h3>Qu&#x27;est-ce qu&#x27;une suite arithmétique ? Quel est son terme général ?</h3>
+    <p class="answer">uₙ₊₁ = uₙ + r. Alors uₙ = u₀ + nr, ou uₙ = u₁ + (n−1)r.</p>
+    <h3>Qu&#x27;est-ce qu&#x27;une suite géométrique ? Quel est son terme général ?</h3>
+    <p class="answer">uₙ₊₁ = q uₙ. Alors uₙ = u₀ qⁿ.</p>
+    <h3>Comment calculer les sommes classiques (rappel de première) ?</h3>
+    <p class="answer">1 + 2 + … + n = n(n+1) / 2 ; 1 + q + … + qⁿ = (1 − qⁿ⁺¹) / (1 − q), pour q ≠ 1</p>
+    <h3>Comment montrer qu&#x27;une suite géométrique est croissante ?</h3>
+    <p class="answer">On étudie le signe de ses termes et la valeur de q. Pour une suite à termes positifs, si q &gt; 1, elle est croissante.</p>
+    <h3>Qu&#x27;est-ce qu&#x27;une suite minorée, majorée, bornée ?</h3>
+    <p class="answer">Minorée : il existe m tel que uₙ ≥ m pour tout n. Majorée : il existe M tel que uₙ ≤ M. Bornée : les deux à la fois.</p>
+    <h3>Que signifie que uₙ converge vers L ?</h3>
+    <p class="answer">Tout intervalle ouvert contenant L contient tous les termes à partir d&#x27;un certain rang.</p>
+    <h3>Que signifie que uₙ tend vers +∞ ?</h3>
+    <p class="answer">Tout intervalle [A ; +∞[ contient tous les termes à partir d&#x27;un certain rang.</p>
+    <h3>Quels sont les théorèmes de comparaison et des gendarmes ?</h3>
+    <p class="answer">Si uₙ ≥ vₙ et vₙ → +∞, alors uₙ → +∞. Si vₙ ≤ uₙ ≤ wₙ et vₙ, wₙ → L, alors uₙ → L.</p>
+    <h3>Quels sont les théorèmes de convergence monotone ?</h3>
+    <p class="answer">Toute suite croissante majorée converge. Toute suite décroissante minorée converge. La limite n&#x27;est pas forcément le majorant ou le minorant trouvé.</p>
+    <h3>Démonstration : une suite croissante non majorée tend vers +∞.</h3>
+    <p class="answer">Soit A un réel. La suite n&#x27;étant pas majorée, il existe N tel que u_N &gt; A. Comme elle est croissante, pour tout n ≥ N, uₙ ≥ u_N &gt; A.</p>
+    <h3>Démonstration : une suite minorée par une suite qui tend vers +∞ tend vers +∞.</h3>
+    <p class="answer">On suppose uₙ ≥ vₙ et vₙ → +∞. Pour tout A, à partir d&#x27;un certain rang vₙ ≥ A, donc uₙ ≥ A.</p>
+    <h3>Comment déterminer la limite de qⁿ ?</h3>
+    <p class="answer">Si −1 &lt; q &lt; 1, qⁿ → 0. Si q = 1, qⁿ → 1. Si q &gt; 1, qⁿ → +∞. Si q ≤ −1, pas de limite. Pour u₀qⁿ, on tient compte du signe de u₀.</p>
+    <h3>Démonstration : inégalité de Bernoulli et limite de qⁿ pour q &gt; 1.</h3>
+    <p class="answer">Pour a &gt; 0, on montre (1+a)ⁿ ≥ 1+na par récurrence. Vrai pour n = 0. Si c&#x27;est vrai au rang n, (1+a)ⁿ⁺¹ ≥ (1+na)(1+a) = 1+(n+1)a+na² ≥ 1+(n+1)a. En posant q = 1+a, on a qⁿ ≥ 1+na, qui tend vers +∞.</p>
+    <h3>Comment montrer qu&#x27;une suite définie par récurrence converge ?</h3>
+    <p class="answer">On montre qu&#x27;elle est monotone et bornée (souvent par récurrence), puis on applique le théorème de convergence monotone.</p>
+    <h3>Comment trouver la limite d&#x27;une suite uₙ₊₁ = f(uₙ) ?</h3>
+    <p class="answer">Si uₙ → L et si f est continue en L, alors L vérifie f(L) = L. On résout cette équation et on garde la solution compatible.</p>
+    <div class="cta-row"><a class="cta" href="index.html#maths-m3">Me tester sur ce chapitre &rarr;</a></div>
+    <div class="pn"><a href="maths-chapitre-2.html">&larr; Chapitre 2</a><a href="maths-chapitre-4.html">Chapitre 4 &rarr;</a></div>
+  </main>
+  <nav class="nav-links">
+    <a href="index.html">Le quiz</a>
+    <a href="revision-bac.html">Fiches Bac</a>
+    <a href="a-propos.html">À propos</a>
+    <a href="contact.html">Contact</a>
+    <a href="confidentialite.html">Confidentialité</a>
+  </nav>
+</div>
+</body>
+</html>

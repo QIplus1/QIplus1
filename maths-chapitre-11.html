@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maths Chapitre 11 : Variables aléatoires et concentration (fiche + quiz) | QI+1</title>
+<meta name="description" content="Fiche de révision maths (spécialité, terminale), chapitre 11 : Sommes de variables aléatoires et concentration. 13 questions-réponses et quiz interactif g…">
+<link rel="canonical" href="https://qiplus1.github.io/QIplus1/maths-chapitre-11.html">
+<meta property="og:url" content="https://qiplus1.github.io/QIplus1/maths-chapitre-11.html">
+<meta name="theme-color" content="#060b1f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="QI+1">
+<meta property="og:title" content="Maths Chapitre 11 : Variables aléatoires et concentration (fiche + quiz) | QI+1">
+<meta property="og:description" content="Fiche de révision maths (spécialité, terminale), chapitre 11 : Sommes de variables aléatoires et concentration. 13 questions-réponses et quiz interactif g…">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://qiplus1.github.io/QIplus1/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg-deep:#060b1f; --bg-mid:#0e1a44; --card-bg:#0b1638; --card-border:rgba(159,216,255,0.14);
+         --star-light:#9fd8ff; --white:#f5f8ff; --muted:#7c8db5; --gold:#f2c572; }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; }
+  body{ font-family:'Inter', system-ui, sans-serif;
+    background: radial-gradient(ellipse at 20% -10%, rgba(159,216,255,0.08), transparent 55%),
+                radial-gradient(ellipse at 100% 110%, rgba(242,197,114,0.05), transparent 45%),
+                linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 100%);
+    background-attachment: fixed;
+    color:var(--white); min-height:100vh; display:flex; justify-content:center; padding:40px 18px; }
+  .wrap{ width:100%; max-width:760px; }
+  .brand{ text-align:center; margin-bottom:24px; font-family:'Fraunces', Georgia, serif; font-size:15px; letter-spacing:0.08em; color:var(--gold); }
+  .brand a{ color:var(--gold); text-decoration:none; }
+  .card{ background:var(--card-bg); border:1px solid var(--card-border); border-radius:18px; padding:36px 34px; box-shadow:0 30px 80px rgba(0,0,0,0.45); }
+  .crumbs{ font-size:13px; color:var(--muted); margin:0 0 16px 0; }
+  .crumbs a{ color:var(--muted); text-decoration:none; } .crumbs a:hover{ color:var(--star-light); }
+  h1{ font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:clamp(22px,4vw,28px); line-height:1.3; margin:0 0 18px 0; }
+  h2{ font-family:'Fraunces', Georgia, serif; font-weight:600; font-size:19px; color:var(--star-light); margin:34px 0 6px 0; padding-top:6px; border-top:1px solid var(--card-border); }
+  h3{ font-size:15.5px; font-weight:600; color:var(--white); margin:20px 0 6px 0; line-height:1.45; }
+  p{ font-size:15px; line-height:1.7; margin:0 0 12px 0; }
+  .muted{ color:var(--muted); font-size:13.5px; }
+  .answer{ color:#dfe8fb; border-left:3px solid rgba(242,197,114,0.5); padding-left:14px; margin-left:2px; }
+  .cta{ display:inline-block; background:var(--gold); color:var(--bg-deep); font-weight:600; font-size:15px; padding:12px 22px; border-radius:10px; text-decoration:none; margin:6px 0 4px 0; }
+  .cta:hover{ filter:brightness(1.08); }
+  .cta-row{ margin:18px 0 6px 0; }
+  a{ color:var(--star-light); }
+  ul.list{ list-style:none; padding:0; margin:0 0 8px 0; }
+  ul.list li{ margin:0 0 8px 0; }
+  ul.list a{ text-decoration:none; display:block; padding:12px 14px; background:rgba(159,216,255,0.05); border:1px solid rgba(159,216,255,0.14); border-radius:10px; font-size:14.5px; line-height:1.45; color:var(--white); }
+  ul.list a:hover{ border-color:var(--star-light); background:rgba(159,216,255,0.1); }
+  ul.list small{ display:block; color:var(--gold); font-size:11.5px; letter-spacing:0.04em; margin-bottom:2px; }
+  .pn{ display:flex; justify-content:space-between; gap:12px; margin-top:30px; flex-wrap:wrap; }
+  .pn a{ font-size:13.5px; text-decoration:none; color:var(--muted); max-width:48%; } .pn a:hover{ color:var(--star-light); }
+  .nav-links{ display:flex; gap:16px; justify-content:center; margin-top:26px; flex-wrap:wrap; }
+  .nav-links a{ font-size:13px; color:var(--muted); text-decoration:none; } .nav-links a:hover{ color:var(--star-light); }
+  @media (max-width:520px){ .card{ padding:26px 20px; } .pn a{ max-width:100%; } }
+  pre.code{ background:rgba(159,216,255,0.06); border:1px solid rgba(159,216,255,0.16); border-left:3px solid rgba(242,197,114,0.5); border-radius:8px; padding:12px 14px; margin:0 0 12px 2px; font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace; font-size:13px; line-height:1.55; color:#dfe8fb; overflow-x:auto; white-space:pre; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><a href="index.html">QI+1</a></div>
+  <main class="card">
+    <p class="crumbs"><a href="index.html">QI+1</a> &rsaquo; <a href="revision-bac.html">Fiches Bac</a> &rsaquo; Maths</p>
+    <h1>Maths – Chapitre 11 : Sommes de variables aléatoires et concentration</h1>
+    <p>Cette fiche de révision rassemble les <strong>13 questions-réponses</strong> du chapitre 11 de spécialité mathématiques (terminale). Relis les réponses, puis teste-toi avec le quiz interactif : en cas d'erreur, la question revient en fin de série jusqu'à ce que tu la maîtrises.</p>
+    <div class="cta-row"><a class="cta" href="index.html#maths-m11">Lancer le quiz de ce chapitre &rarr;</a></div>
+    <h2>Questions et réponses du chapitre</h2>
+    <h3>Qu&#x27;est-ce qu&#x27;une variable aléatoire ?</h3>
+    <p class="answer">Elle associe un nombre réel à chaque issue d&#x27;une expérience aléatoire.</p>
+    <h3>Qu&#x27;est-ce que l&#x27;espérance et comment la calculer ?</h3>
+    <p class="answer">La moyenne des valeurs pondérées par leurs probabilités : E(X) = Σ xᵢ P(X = xᵢ).</p>
+    <h3>Qu&#x27;est-ce que la variance ? l&#x27;écart-type ?</h3>
+    <p class="answer">La variance mesure la dispersion autour de l&#x27;espérance : V(X) = E(X²) − E(X)². L&#x27;écart-type est σ = √V(X).</p>
+    <h3>Quelles sont les règles sur l&#x27;espérance ?</h3>
+    <p class="answer">E(X + Y) = E(X) + E(Y), toujours. E(aX + b) = a E(X) + b.</p>
+    <h3>Quelles sont les règles sur la variance ?</h3>
+    <p class="answer">V(aX + b) = a² V(X). Si X et Y sont indépendantes, V(X + Y) = V(X) + V(Y).</p>
+    <h3>Démonstration : espérance et variance de la loi binomiale.</h3>
+    <p class="answer">X = X₁ + … + Xₙ, somme de variables de Bernoulli indépendantes. Chacune a pour espérance p et variance p(1−p). Donc E(X) = np et V(X) = np(1−p).</p>
+    <h3>Qu&#x27;est-ce qu&#x27;un échantillon de taille n ?</h3>
+    <p class="answer">Une liste (X₁, …, Xₙ) de variables indépendantes de même loi, d&#x27;espérance μ et de variance V.</p>
+    <h3>Que valent les indicateurs de la somme Sₙ et de la moyenne Mₙ = Sₙ/n ?</h3>
+    <p class="answer">Sₙ : espérance nμ, variance nV, écart-type σ√n. Mₙ : espérance μ, variance V/n, écart-type σ/√n.</p>
+    <h3>Que permet l&#x27;inégalité de Bienaymé-Tchebychev ?</h3>
+    <p class="answer">Majorer la probabilité d&#x27;un écart à l&#x27;espérance, pour tout δ &gt; 0 : P( |X − E(X)| ≥ δ ) ≤ V(X) / δ²</p>
+    <h3>Qu&#x27;est-ce que l&#x27;inégalité de concentration ?</h3>
+    <p class="answer">P( |Mₙ − μ| ≥ δ ) ≤ V / (n δ²)</p>
+    <h3>Comment trouver une taille d&#x27;échantillon ?</h3>
+    <p class="answer">Pour que ce risque soit inférieur à α, il suffit de choisir n ≥ V/(α δ²).</p>
+    <h3>Que signifie la concentration autour de l&#x27;espérance ?</h3>
+    <p class="answer">La variable a une forte probabilité de prendre ses valeurs près de son espérance.</p>
+    <h3>Qu&#x27;est-ce que la loi des grands nombres ?</h3>
+    <p class="answer">Pour tout δ &gt; 0, P(|Mₙ − μ| ≥ δ) tend vers 0 quand n tend vers +∞. En répétant une expérience, la fréquence observée tend à se rapprocher de la probabilité.</p>
+    <div class="cta-row"><a class="cta" href="index.html#maths-m11">Me tester sur ce chapitre &rarr;</a></div>
+    <div class="pn"><a href="maths-chapitre-10.html">&larr; Chapitre 10</a><a href="maths-chapitre-12.html">Chapitre 12 &rarr;</a></div>
+  </main>
+  <nav class="nav-links">
+    <a href="index.html">Le quiz</a>
+    <a href="revision-bac.html">Fiches Bac</a>
+    <a href="a-propos.html">À propos</a>
+    <a href="contact.html">Contact</a>
+    <a href="confidentialite.html">Confidentialité</a>
+  </nav>
+</div>
+</body>
+</html>
